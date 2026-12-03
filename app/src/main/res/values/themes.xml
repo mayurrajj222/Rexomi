@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.CineNova" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cinenova_bg</item>
+        <item name="android:colorBackground">@color/cinenova_bg</item>
+        <item name="android:statusBarColor">@color/cinenova_bg</item>
+        <item name="android:navigationBarColor">@color/cinenova_bg</item>
+    </style>
+
+    <color name="cinenova_bg">#0A0B10</color>
+</resources>

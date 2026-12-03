@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep obsidian background -->
+    <path
+        android:fillColor="#0A0B10"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Subtle crimson glow circle -->
+    <path
+        android:fillAlpha="0.18"
+        android:fillColor="#E50914"
+        android:pathData="M88,90m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0" />
+
+    <!-- Stylized aperture ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M88,54a36,36 0,1 1,0 72a36,36 0,1 1,0 -72z"
+        android:strokeWidth="4"
+        android:strokeColor="#FF3D57" />
+
+    <!-- Play prism -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M78,72 L106,90 L78,108 Z" />
+
+    <!-- Accent bar -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M144,104 L256,104 L256,108 L144,108 Z" />
+
+    <!-- Stylized wordmark bars representing CineNova -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M144,74 h18 v8 h-18 z M168,74 h26 v8 h-26 z M200,74 h14 v8 h-14 z M220,74 h36 v8 h-36 z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M144,88 h76 v6 h-76 z" />
+</vector>
