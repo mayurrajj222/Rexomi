@@ -5,7 +5,7 @@
 ---
 
 ## Key Features
-
+go go
 - **Original Branding & Animated Splash Screen**
   - Custom vector aperture-play logo (`CineNovaLogoMark`), dark obsidian visual identity (`#0A0B10` with `#FF3D57` crimson & `#F59E0B` amber accents), and animated scale/alpha/glow splash screen.
 - **Local Multi-Profile Support (No Accounts Required)**
